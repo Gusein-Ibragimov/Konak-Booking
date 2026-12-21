@@ -1,6 +1,7 @@
-<script setup lang="ts">
-
-</script>
+<script setup lang="ts"></script>
 <template>
-<div><SiteHeader simple/><main class="auth"><slot/></main></div>
+  <div>
+    <SiteHeader simple />
+    <main class="auth"><slot /></main>
+  </div>
 </template>

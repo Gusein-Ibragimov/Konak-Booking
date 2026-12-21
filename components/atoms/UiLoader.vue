@@ -1,6 +1,4 @@
-<script setup lang="ts">
-
-</script>
+<script setup lang="ts"></script>
 <template>
-<span class="loader" role="status">Yükleniyor…</span>
+  <span class="loader" role="status">Yükleniyor…</span>
 </template>

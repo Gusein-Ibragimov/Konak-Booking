@@ -1,6 +1,4 @@
-<script setup lang="ts">
-
-</script>
+<script setup lang="ts"></script>
 <template>
-<NuxtLink to="/" class="logo">Konak<span>.com</span></NuxtLink>
+  <NuxtLink to="/" class="logo">Konak<span>.com</span></NuxtLink>
 </template>

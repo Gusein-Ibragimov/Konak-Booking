@@ -1,7 +1,7 @@
 <script setup lang="ts">
-definePageMeta({layout:'auth',middleware:'guest'})
+definePageMeta({ layout: 'auth', middleware: 'guest' })
 useMeta('Hesap')
 </script>
 <template>
-<AuthForm mode="signup"/>
+  <AuthForm mode="signup" />
 </template>

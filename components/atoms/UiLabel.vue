@@ -1,6 +1,6 @@
 <script setup lang="ts">
-defineProps<{text:string}>()
+defineProps<{ text: string }>()
 </script>
 <template>
-<span class="label">{{text}}</span>
+  <span class="label">{{ text }}</span>
 </template>

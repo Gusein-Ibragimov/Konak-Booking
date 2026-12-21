@@ -1,6 +1,6 @@
 <script setup lang="ts">
-defineProps<{id:number;alt:string}>()
+defineProps<{ id: number; alt: string }>()
 </script>
 <template>
-<img :src="photo(id)" :alt="alt">
+  <img :src="photo(id)" :alt="alt" />
 </template>

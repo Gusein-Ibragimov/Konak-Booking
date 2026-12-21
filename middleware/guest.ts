@@ -1,1 +1,3 @@
-export default defineNuxtRouteMiddleware(()=>{if(useAuthStore().logged)return navigateTo('/hesap')})
+export default defineNuxtRouteMiddleware(() => {
+  if (useAuthStore().logged) return navigateTo('/hesap')
+})

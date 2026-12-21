@@ -1,6 +1,8 @@
-<script setup lang="ts">
-
-</script>
+<script setup lang="ts"></script>
 <template>
-<div><SiteHeader/><main><slot/></main><SiteFooter/></div>
+  <div>
+    <SiteHeader />
+    <main><slot /></main>
+    <SiteFooter />
+  </div>
 </template>

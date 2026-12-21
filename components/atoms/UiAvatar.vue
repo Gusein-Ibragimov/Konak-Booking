@@ -1,6 +1,6 @@
 <script setup lang="ts">
-defineProps<{name:string}>()
+defineProps<{ name: string }>()
 </script>
 <template>
-<span class="avatar">{{name[0]?.toUpperCase()}}</span>
+  <span class="avatar">{{ name[0]?.toUpperCase() }}</span>
 </template>

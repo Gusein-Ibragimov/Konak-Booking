@@ -1,6 +1,6 @@
 <script setup lang="ts">
-defineProps<{value:string}>()
+defineProps<{ value: string }>()
 </script>
 <template>
-<strong class="price">{{value}}</strong>
+  <strong class="price">{{ value }}</strong>
 </template>

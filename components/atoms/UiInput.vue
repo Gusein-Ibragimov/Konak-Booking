@@ -1,6 +1,6 @@
 <script setup lang="ts">
-const value=defineModel<string>({required:true})
+const value = defineModel<string>({ required: true })
 </script>
 <template>
-<input v-model="value" class="input">
+  <input v-model="value" class="input" />
 </template>
