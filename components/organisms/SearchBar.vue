@@ -39,11 +39,11 @@ function search() {
 }
 function clearCity() {
   t.q = ''
-  panel = 'city'
+  panel.value = 'city'
 }
 function chooseCity(name: string) {
   t.q = name
-  panel = 'dates'
+  panel.value = 'dates'
 }
 </script>
 <template>

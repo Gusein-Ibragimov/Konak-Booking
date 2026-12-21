@@ -17,8 +17,8 @@ const variants: Record<string, string[]> = {
 }
 const chosen = ref('')
 function search() {
-  done = true
-  chosen = ''
+  done.value = true
+  chosen.value = ''
 }
 </script>
 <template>
