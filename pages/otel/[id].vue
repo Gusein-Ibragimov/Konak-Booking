@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import type {Product,Review,Query} from '~/types'
 const route=useRoute(),{get,store}=useCatalog(),user=useAuthStore(),ui=useUiStore(),{has,toggle}=useSave()
-if(route.query.adults)store.trip=readTrip(route.query as Query)
+if(route.query.adults)Object.assign(store.trip,readTrip(route.query as Query))
 const path='/products/'+route.params.id
 const {data,status,refresh,error}=await useAsyncData(path,async()=>{
  const [p,related,reviews]=await Promise.all([get<Product>(path),get<Product[]>(path+'/related'),get<Review[]>(path+'/reviews')])

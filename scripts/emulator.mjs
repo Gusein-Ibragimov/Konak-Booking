@@ -7,5 +7,5 @@ method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({e
 })
 if(!result.ok&&(await result.json()).error?.message!=='EMAIL_EXISTS')throw Error('Test hesabı oluşturulamadı')
 const command=process.platform==='win32'?'npm.cmd':'npm'
-const child=spawn(command,['run','dev'],{stdio:'inherit',shell:process.platform==='win32',env:{...process.env,NUXT_PUBLIC_AUTH_MODE:'emulator'}})
+const child=spawn(command,['run','demo'],{stdio:'inherit',shell:process.platform==='win32',env:{...process.env,NUXT_PUBLIC_AUTH_MODE:'emulator'}})
 child.on('exit',code=>process.exitCode=code??1)

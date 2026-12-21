@@ -8,7 +8,7 @@ export async function useListing(group:'type'|'brand'|'city'|'deal'|'search'){
  const query=computed(()=>({...scope,...filters,amenities:filters.amenities.join('|'),q:group==='search'?String(route.query.q||''):''}))
  const request=useDebounce(query,160)
  watch(()=>[filters.max,filters.score,filters.stars,filters.sort,filters.amenities,route.query],()=>filters.page=1,{deep:true})
- watch(()=>route.query,q=>{if(group==='search')store.trip=readTrip(q as Query)},{immediate:true})
+ watch(()=>route.query,q=>{if(group==='search')Object.assign(store.trip,readTrip(q as Query))},{immediate:true})
  const state=await useAsyncData('list-'+group+slug,async()=>{
  const home=await load()
  const section={type:home.types,brand:home.brands,city:home.cities,deal:home.campaigns,search:[]}[group]
