@@ -35,3 +35,9 @@ Fotoğraf kaynakları • Unsplash • https://unsplash.com/license • Dosya nu
 40 https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=1080&q=82
 41 https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=1080&q=82
 42 https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1080&q=82
+
+Demo karşılaştırmasında gösterilen referans ekranı
+EHL Insights · Hotel Direct Booking Strategies That Actually Work
+https://hospitalityinsights.ehl.edu/hotel-direct-booking-strategies
+https://hospitalityinsights.ehl.edu/hs-fs/hubfs/online-travel-agency.jpg?height=1243&name=online-travel-agency.jpg&width=1352
+Bu görsel yalnızca eğitim videosundaki karşılaştırmada yer alır.
