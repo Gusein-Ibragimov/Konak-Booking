@@ -8,9 +8,9 @@
   "scripts": {
     "api": "node --import tsx server-api/index.ts",
     "dev": "concurrently -k \"npm:api\" \"nuxt dev\"",
-    "build": "node scripts/render.mjs build",
-    "generate": "node scripts/render.mjs generate",
-    "start": "concurrently -k \"npm:api\" \"node .output/server/index.mjs\"",
+    "build": "node --env-file-if-exists=.env scripts/render.mjs build",
+    "generate": "node --env-file-if-exists=.env scripts/render.mjs generate",
+    "start": "concurrently -k \"npm:api\" \"node --env-file-if-exists=.env .output/server/index.mjs\"",
     "typecheck": "nuxt typecheck && tsc -p server-api/tsconfig.json",
     "test": "vitest run",
     "postinstall": "nuxt prepare",
