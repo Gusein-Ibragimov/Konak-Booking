@@ -16,18 +16,16 @@ const variants: Record<string, string[]> = {
   taksi: ['Standart', 'Konfor', 'Minibüs']
 }
 const chosen = ref('')
+function search() {
+  done = true
+  chosen = ''
+}
 </script>
 <template>
   <div class="wrap section info stack">
     <h1>{{ label }}</h1>
     <UiAlert>Örnek fiyatlar · Yalnızca konaklama rezervasyonu yapılabilir.</UiAlert>
-    <form
-      class="box stack"
-      @submit.prevent="
-        done = true
-        chosen = ''
-      "
-    >
+    <form class="box stack" @submit.prevent="search">
       <FormField v-if="route.params.slug !== 'gezi'" label="Nereden?" v-model="from" /><FormField
         label="Nereye?"
         v-model="to"

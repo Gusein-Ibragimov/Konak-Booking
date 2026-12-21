@@ -22,6 +22,10 @@ watch(
     else if (!dialog.value?.open) dialog.value?.showModal()
   }
 )
+function currency(c: string) {
+  ui.currency = c
+  ui.close()
+}
 </script>
 <template>
   <div>
@@ -64,10 +68,7 @@ watch(
             kind="outline"
             v-for="c in ['TRY', 'USD', 'EUR', 'GBP']"
             :key="c"
-            @click="
-              ui.currency = c
-              ui.close()
-            "
+            @click="currency(c)"
             >{{ c }} {{ ui.currency === c ? '✓' : '' }}</UiButton
           ></template
         >

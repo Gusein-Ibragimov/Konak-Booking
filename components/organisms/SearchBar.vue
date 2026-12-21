@@ -37,6 +37,14 @@ function search() {
     query: { ...t, flights: String(t.flights) }
   })
 }
+function clearCity() {
+  t.q = ''
+  panel = 'city'
+}
+function chooseCity(name: string) {
+  t.q = name
+  panel = 'dates'
+}
 </script>
 <template>
   <form ref="root" class="search" @submit.prevent="search" @keydown.esc="panel = ''">
@@ -48,28 +56,16 @@ function search() {
           aria-label="Seyahat noktası"
           @focus="panel = 'city'"
           @click="panel = 'city'"
-        /><button
-          v-if="t.q"
-          aria-label="Temizle"
-          type="button"
-          @click="
-            t.q = ''
-            panel = 'city'
-          "
-        >
+        /><button v-if="t.q" aria-label="Temizle" type="button" @click="clearCity">
           <UiIcon name="X" :size="17" />
         </button>
       </div>
       <div v-if="panel === 'city'" class="popover">
-        <b>{{ t.q ? 'Öneriler' : 'Popüler destinasyonlar' }}</b
-        ><CityOption
+        <b>{{ t.q ? 'Öneriler' : 'Popüler destinasyonlar' }}</b><CityOption
           v-for="city in suggestions"
           :key="city.slug"
           :city="city"
-          @click="
-            t.q = city.name
-            panel = 'dates'
-          "
+          @click="chooseCity(city.name)"
         /><small v-if="!suggestions.length">Şehir veya tesis adına göre arayın.</small>
       </div>
     </div>
