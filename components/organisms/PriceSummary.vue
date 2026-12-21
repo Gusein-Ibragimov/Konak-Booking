@@ -7,7 +7,7 @@ const cart = useCartStore(),
     <h2>Fiyat özeti</h2>
     <div class="between"><span>Konaklama</span>{{ money(cart.subtotal) }}</div>
     <div class="between" v-if="cart.transfer === 'Özel transfer'">
-      Transfer <b>{{ money(850) }}</b>
+      Transfer <b>{{ money(transferFee) }}</b>
     </div>
     <hr />
     <div class="between">

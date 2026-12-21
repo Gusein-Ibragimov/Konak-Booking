@@ -15,7 +15,7 @@ const cart = useCartStore(),
       /><RadioCard
         v-model="cart.transfer"
         title="Özel transfer"
-        :detail="'E-posta ile belge ve havaalanından tesise araç · ' + money(850)"
+        :detail="'E-posta ile belge ve havaalanından tesise araç · ' + money(transferFee)"
       /><UiAlert>Bu adım simülasyondur. E-posta gönderilmez.</UiAlert>
     </section>
     <PriceSummary><NuxtLink class="btn primary" to="/odeme/odeme">Ödemeye geç</NuxtLink></PriceSummary>

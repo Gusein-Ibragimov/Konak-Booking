@@ -5,7 +5,7 @@ export const useCartStore = defineStore('cart', () => {
     address = ref<Address>(),
     transfer = ref('E-posta')
   const subtotal = computed(() => items.value.reduce((n, x) => n + lineTotal(x), 0))
-  const total = computed(() => subtotal.value + (transfer.value === 'Özel transfer' ? 850 : 0))
+  const total = computed(() => subtotal.value + transferPrice(transfer.value))
   function add(item: CartItem) {
     items.value.push(item)
   }

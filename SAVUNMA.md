@@ -19,6 +19,6 @@ Gecelik fiyat 2.103 TL, Deluxe farkı 650 TL, konaklama üç gece ve oda sayıs�
 ## Küçük değişiklik alıştırmaları
 
 - Bir sayfada sekiz tesis göstermek için server-api/catalog.ts içinde varsayılan limit değerini 8 yapın. Sayfalama testindeki son eleman seçimini de yeni limite uyarlayın.
-- Transfer ücretini değiştirirken stores/cart.ts, PriceSummary.vue ve pages/odeme/teslim.vue içindeki değerin tutarlı olmasına dikkat edin. İyileştirme olarak ücreti tek bir sabite taşıyın.
+- Transfer ücretini güncellemek için utils/trip.ts içindeki transferFee değerini değiştirin. Teslimat, fiyat özeti ve sepet tutarının birlikte güncellendiğini kontrol edin.
 - Yeni bir filtre eklerken önce API sorgusunu, sonra useListing içindeki durumu ve temizleme işlevini, son olarak ListingView içindeki alanı güncelleyin.
 - İki farklı hesapla giriş yapın. Favoriler ve siparişler birbirine karışmamalı. Emülatör açıkken npm run test:rules ile tarayıcı arayüzünü kullanmadan da kontrol edin.

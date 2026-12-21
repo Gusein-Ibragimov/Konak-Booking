@@ -37,3 +37,6 @@ export const lineTotal = (item: CartItem) => item.rate * item.trip.rooms * night
 export const photo = (n: number) => '/img/' + n + '.jpg'
 export const ratingText = (n: number) =>
   n >= 9 ? 'Fevkalade' : n >= 8.5 ? 'Harika' : n >= 8 ? 'Çok iyi' : 'İyi'
+
+export const transferFee = 850
+export const transferPrice = (option: string) => option === 'Özel transfer' ? transferFee : 0
