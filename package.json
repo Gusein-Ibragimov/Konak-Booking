@@ -1,7 +1,7 @@
 {
   "name":"konak-web-programlama","private":true,"type":"module","engines":{"node":">=22.14.0"},
   "scripts":{
-    "api":"tsx server-api/index.ts",
+    "api":"node --import tsx server-api/index.ts",
     "dev":"concurrently -k \"npm:api\" \"nuxt dev\"",
     "build":"node scripts/render.mjs build","generate":"node scripts/render.mjs generate",
     "start":"concurrently -k \"npm:api\" \"node .output/server/index.mjs\"",
