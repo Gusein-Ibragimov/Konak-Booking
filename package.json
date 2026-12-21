@@ -16,7 +16,8 @@
     "postinstall": "nuxt prepare",
     "emulators": "npx --yes firebase-tools@13.35.1 emulators:start --only auth,firestore --project demo-konak",
     "dev:firebase": "node scripts/emulator.mjs",
-    "demo": "npm run build && npm start"
+    "demo": "npm run build && npm start",
+    "test:rules": "node scripts/test-rules.mjs"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.2.5",
