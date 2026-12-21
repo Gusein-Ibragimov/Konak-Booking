@@ -1,0 +1,14 @@
+[
+  {
+    "slug": "kisa-tatil",
+    "name": "Kısa tatil fırsatları",
+    "description": "Seçili tesislerde %15 indirimle birkaç günlüğüne uzaklaşın.",
+    "image": 4
+  },
+  {
+    "slug": "erken",
+    "name": "Erken rezervasyon",
+    "description": "Tatilinizi önceden planlayın, seçili odalarda %20 kazanın.",
+    "image": 33
+  }
+]

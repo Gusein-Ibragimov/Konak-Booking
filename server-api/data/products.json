@@ -1,0 +1,4034 @@
+[
+  {
+    "id": 1,
+    "name": "Mira İstanbul Grand Hotel",
+    "city": "istanbul",
+    "type": "otel",
+    "brand": "mira",
+    "images": [
+      31,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.2,
+    "count": 205,
+    "price": 2103,
+    "stars": 5,
+    "distance": 0.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 2,
+    "name": "Luma İstanbul City Apartments",
+    "city": "istanbul",
+    "type": "daire",
+    "brand": "luma",
+    "images": [
+      25,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8.5,
+    "count": 246,
+    "price": 2856,
+    "stars": 4,
+    "distance": 1.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 3,
+    "name": "Arven İstanbul Resort & Spa",
+    "city": "istanbul",
+    "type": "tatil-koyu",
+    "brand": "arven",
+    "images": [
+      32,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 7.8,
+    "count": 287,
+    "price": 3609,
+    "stars": 3,
+    "distance": 2.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 4,
+    "name": "Pera İstanbul Garden Villa",
+    "city": "istanbul",
+    "type": "villa",
+    "brand": "pera",
+    "images": [
+      24,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.6,
+    "count": 328,
+    "price": 4362,
+    "stars": 5,
+    "distance": 2.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 5,
+    "name": "Arden İstanbul Chalet",
+    "city": "istanbul",
+    "type": "dag-evi",
+    "brand": "arden",
+    "images": [
+      36,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 8.9,
+    "count": 369,
+    "price": 5115,
+    "stars": 4,
+    "distance": 3.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 6,
+    "name": "Lotus İstanbul Pansiyon",
+    "city": "istanbul",
+    "type": "pansiyon",
+    "brand": "lotus",
+    "images": [
+      35,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.2,
+    "count": 410,
+    "price": 5868,
+    "stars": 3,
+    "distance": 4.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 7,
+    "name": "Nova İstanbul Boutique Hotel",
+    "city": "istanbul",
+    "type": "butik",
+    "brand": "nova",
+    "images": [
+      18,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 7.5,
+    "count": 451,
+    "price": 6621,
+    "stars": 5,
+    "distance": 0.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 8,
+    "name": "Riva İstanbul Bungalows",
+    "city": "istanbul",
+    "type": "bungalov",
+    "brand": "riva",
+    "images": [
+      16,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 9.3,
+    "count": 492,
+    "price": 1774,
+    "stars": 4,
+    "distance": 1.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 9,
+    "name": "Duru İstanbul Hostel",
+    "city": "istanbul",
+    "type": "hostel",
+    "brand": "duru",
+    "images": [
+      17,
+      40,
+      20,
+      26,
+      22
+    ],
+    "score": 8.6,
+    "count": 533,
+    "price": 2527,
+    "stars": 3,
+    "distance": 1.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 10,
+    "name": "Palm İstanbul Apart",
+    "city": "istanbul",
+    "type": "apart",
+    "brand": "palm",
+    "images": [
+      26,
+      18,
+      20,
+      17,
+      22
+    ],
+    "score": 7.9,
+    "count": 574,
+    "price": 3280,
+    "stars": 5,
+    "distance": 2.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 11,
+    "name": "Mira İstanbul Suites",
+    "city": "istanbul",
+    "type": "suit",
+    "brand": "mira",
+    "images": [
+      34,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.7,
+    "count": 615,
+    "price": 4033,
+    "stars": 4,
+    "distance": 3.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 12,
+    "name": "Luma İstanbul Guest House",
+    "city": "istanbul",
+    "type": "konukevi",
+    "brand": "luma",
+    "images": [
+      19,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 9,
+    "count": 656,
+    "price": 4786,
+    "stars": 3,
+    "distance": 4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 13,
+    "name": "Pera Kapadokya Grand Hotel",
+    "city": "kapadokya",
+    "type": "otel",
+    "brand": "pera",
+    "images": [
+      15,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.3,
+    "count": 697,
+    "price": 5539,
+    "stars": 5,
+    "distance": 0.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 14,
+    "name": "Arden Kapadokya City Apartments",
+    "city": "kapadokya",
+    "type": "daire",
+    "brand": "arden",
+    "images": [
+      25,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 7.6,
+    "count": 738,
+    "price": 6292,
+    "stars": 4,
+    "distance": 0.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 15,
+    "name": "Lotus Kapadokya Resort & Spa",
+    "city": "kapadokya",
+    "type": "tatil-koyu",
+    "brand": "lotus",
+    "images": [
+      32,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.4,
+    "count": 779,
+    "price": 1445,
+    "stars": 3,
+    "distance": 1.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 16,
+    "name": "Nova Kapadokya Garden Villa",
+    "city": "kapadokya",
+    "type": "villa",
+    "brand": "nova",
+    "images": [
+      24,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.7,
+    "count": 820,
+    "price": 2198,
+    "stars": 5,
+    "distance": 2.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 17,
+    "name": "Riva Kapadokya Chalet",
+    "city": "kapadokya",
+    "type": "dag-evi",
+    "brand": "riva",
+    "images": [
+      36,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8,
+    "count": 861,
+    "price": 2951,
+    "stars": 4,
+    "distance": 3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 18,
+    "name": "Duru Kapadokya Pansiyon",
+    "city": "kapadokya",
+    "type": "pansiyon",
+    "brand": "duru",
+    "images": [
+      35,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 9.8,
+    "count": 902,
+    "price": 3704,
+    "stars": 3,
+    "distance": 3.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 19,
+    "name": "Palm Kapadokya Boutique Hotel",
+    "city": "kapadokya",
+    "type": "butik",
+    "brand": "palm",
+    "images": [
+      18,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.1,
+    "count": 943,
+    "price": 4457,
+    "stars": 5,
+    "distance": 4.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 20,
+    "name": "Mira Kapadokya Bungalows",
+    "city": "kapadokya",
+    "type": "bungalov",
+    "brand": "mira",
+    "images": [
+      16,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 8.4,
+    "count": 984,
+    "price": 5210,
+    "stars": 4,
+    "distance": 0.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 21,
+    "name": "Luma Kapadokya Hostel",
+    "city": "kapadokya",
+    "type": "hostel",
+    "brand": "luma",
+    "images": [
+      17,
+      21,
+      20,
+      26,
+      22
+    ],
+    "score": 7.7,
+    "count": 1025,
+    "price": 5963,
+    "stars": 3,
+    "distance": 1.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 22,
+    "name": "Arven Kapadokya Apart",
+    "city": "kapadokya",
+    "type": "apart",
+    "brand": "arven",
+    "images": [
+      26,
+      19,
+      20,
+      17,
+      22
+    ],
+    "score": 9.5,
+    "count": 1066,
+    "price": 6716,
+    "stars": 5,
+    "distance": 2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 23,
+    "name": "Pera Kapadokya Suites",
+    "city": "kapadokya",
+    "type": "suit",
+    "brand": "pera",
+    "images": [
+      34,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 8.8,
+    "count": 1107,
+    "price": 1869,
+    "stars": 4,
+    "distance": 2.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 24,
+    "name": "Arden Kapadokya Guest House",
+    "city": "kapadokya",
+    "type": "konukevi",
+    "brand": "arden",
+    "images": [
+      19,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.1,
+    "count": 1148,
+    "price": 2622,
+    "stars": 3,
+    "distance": 3.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 25,
+    "name": "Nova Paris Grand Hotel",
+    "city": "paris",
+    "type": "otel",
+    "brand": "nova",
+    "images": [
+      21,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.9,
+    "count": 1189,
+    "price": 3375,
+    "stars": 5,
+    "distance": 4.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 26,
+    "name": "Riva Paris City Apartments",
+    "city": "paris",
+    "type": "daire",
+    "brand": "riva",
+    "images": [
+      25,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.2,
+    "count": 1230,
+    "price": 4128,
+    "stars": 4,
+    "distance": 0.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 27,
+    "name": "Duru Paris Resort & Spa",
+    "city": "paris",
+    "type": "tatil-koyu",
+    "brand": "duru",
+    "images": [
+      32,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8.5,
+    "count": 1271,
+    "price": 4881,
+    "stars": 3,
+    "distance": 1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 28,
+    "name": "Palm Paris Garden Villa",
+    "city": "paris",
+    "type": "villa",
+    "brand": "palm",
+    "images": [
+      24,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 7.8,
+    "count": 1312,
+    "price": 5634,
+    "stars": 5,
+    "distance": 1.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 29,
+    "name": "Mira Paris Chalet",
+    "city": "paris",
+    "type": "dag-evi",
+    "brand": "mira",
+    "images": [
+      36,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.6,
+    "count": 1353,
+    "price": 6387,
+    "stars": 4,
+    "distance": 2.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 30,
+    "name": "Luma Paris Pansiyon",
+    "city": "paris",
+    "type": "pansiyon",
+    "brand": "luma",
+    "images": [
+      35,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 8.9,
+    "count": 1394,
+    "price": 1540,
+    "stars": 3,
+    "distance": 3.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 31,
+    "name": "Arven Paris Boutique Hotel",
+    "city": "paris",
+    "type": "butik",
+    "brand": "arven",
+    "images": [
+      18,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.2,
+    "count": 1435,
+    "price": 2293,
+    "stars": 5,
+    "distance": 3.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 32,
+    "name": "Pera Paris Bungalows",
+    "city": "paris",
+    "type": "bungalov",
+    "brand": "pera",
+    "images": [
+      16,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 7.5,
+    "count": 1476,
+    "price": 3046,
+    "stars": 4,
+    "distance": 4.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 33,
+    "name": "Arden Paris Hostel",
+    "city": "paris",
+    "type": "hostel",
+    "brand": "arden",
+    "images": [
+      17,
+      34,
+      20,
+      26,
+      22
+    ],
+    "score": 9.3,
+    "count": 1517,
+    "price": 3799,
+    "stars": 3,
+    "distance": 0.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 34,
+    "name": "Lotus Paris Apart",
+    "city": "paris",
+    "type": "apart",
+    "brand": "lotus",
+    "images": [
+      26,
+      40,
+      20,
+      17,
+      22
+    ],
+    "score": 8.6,
+    "count": 1558,
+    "price": 4552,
+    "stars": 5,
+    "distance": 1.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 35,
+    "name": "Nova Paris Suites",
+    "city": "paris",
+    "type": "suit",
+    "brand": "nova",
+    "images": [
+      34,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 7.9,
+    "count": 1599,
+    "price": 5305,
+    "stars": 4,
+    "distance": 2.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 36,
+    "name": "Riva Paris Guest House",
+    "city": "paris",
+    "type": "konukevi",
+    "brand": "riva",
+    "images": [
+      19,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.7,
+    "count": 1640,
+    "price": 6058,
+    "stars": 3,
+    "distance": 2.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 37,
+    "name": "Palm Roma Grand Hotel",
+    "city": "roma",
+    "type": "otel",
+    "brand": "palm",
+    "images": [
+      29,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9,
+    "count": 1681,
+    "price": 6811,
+    "stars": 5,
+    "distance": 3.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 38,
+    "name": "Mira Roma City Apartments",
+    "city": "roma",
+    "type": "daire",
+    "brand": "mira",
+    "images": [
+      25,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.3,
+    "count": 1722,
+    "price": 1964,
+    "stars": 4,
+    "distance": 4.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 39,
+    "name": "Luma Roma Resort & Spa",
+    "city": "roma",
+    "type": "tatil-koyu",
+    "brand": "luma",
+    "images": [
+      32,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 7.6,
+    "count": 1763,
+    "price": 2717,
+    "stars": 3,
+    "distance": 0.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 40,
+    "name": "Arven Roma Garden Villa",
+    "city": "roma",
+    "type": "villa",
+    "brand": "arven",
+    "images": [
+      24,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.4,
+    "count": 1804,
+    "price": 3470,
+    "stars": 5,
+    "distance": 1.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 41,
+    "name": "Pera Roma Chalet",
+    "city": "roma",
+    "type": "dag-evi",
+    "brand": "pera",
+    "images": [
+      36,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.7,
+    "count": 1845,
+    "price": 4223,
+    "stars": 4,
+    "distance": 1.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 42,
+    "name": "Arden Roma Pansiyon",
+    "city": "roma",
+    "type": "pansiyon",
+    "brand": "arden",
+    "images": [
+      35,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8,
+    "count": 1886,
+    "price": 4976,
+    "stars": 3,
+    "distance": 2.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 43,
+    "name": "Lotus Roma Boutique Hotel",
+    "city": "roma",
+    "type": "butik",
+    "brand": "lotus",
+    "images": [
+      18,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 9.8,
+    "count": 1927,
+    "price": 5729,
+    "stars": 5,
+    "distance": 3.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 44,
+    "name": "Nova Roma Bungalows",
+    "city": "roma",
+    "type": "bungalov",
+    "brand": "nova",
+    "images": [
+      16,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.1,
+    "count": 1968,
+    "price": 6482,
+    "stars": 4,
+    "distance": 3.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 45,
+    "name": "Riva Roma Hostel",
+    "city": "roma",
+    "type": "hostel",
+    "brand": "riva",
+    "images": [
+      17,
+      18,
+      20,
+      26,
+      22
+    ],
+    "score": 8.4,
+    "count": 2009,
+    "price": 1635,
+    "stars": 3,
+    "distance": 0.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 46,
+    "name": "Duru Roma Apart",
+    "city": "roma",
+    "type": "apart",
+    "brand": "duru",
+    "images": [
+      26,
+      21,
+      20,
+      17,
+      22
+    ],
+    "score": 7.7,
+    "count": 2050,
+    "price": 2388,
+    "stars": 5,
+    "distance": 0.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 47,
+    "name": "Palm Roma Suites",
+    "city": "roma",
+    "type": "suit",
+    "brand": "palm",
+    "images": [
+      34,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9.5,
+    "count": 2091,
+    "price": 3141,
+    "stars": 4,
+    "distance": 1.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 48,
+    "name": "Mira Roma Guest House",
+    "city": "roma",
+    "type": "konukevi",
+    "brand": "mira",
+    "images": [
+      19,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.8,
+    "count": 2132,
+    "price": 3894,
+    "stars": 3,
+    "distance": 2.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 49,
+    "name": "Arven Londra Grand Hotel",
+    "city": "londra",
+    "type": "otel",
+    "brand": "arven",
+    "images": [
+      31,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.1,
+    "count": 2173,
+    "price": 4647,
+    "stars": 5,
+    "distance": 2.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 50,
+    "name": "Pera Londra City Apartments",
+    "city": "londra",
+    "type": "daire",
+    "brand": "pera",
+    "images": [
+      25,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.9,
+    "count": 2214,
+    "price": 5400,
+    "stars": 4,
+    "distance": 3.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 51,
+    "name": "Arden Londra Resort & Spa",
+    "city": "londra",
+    "type": "tatil-koyu",
+    "brand": "arden",
+    "images": [
+      32,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.2,
+    "count": 2255,
+    "price": 6153,
+    "stars": 3,
+    "distance": 4.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 52,
+    "name": "Lotus Londra Garden Villa",
+    "city": "londra",
+    "type": "villa",
+    "brand": "lotus",
+    "images": [
+      24,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8.5,
+    "count": 2296,
+    "price": 6906,
+    "stars": 5,
+    "distance": 0.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 53,
+    "name": "Nova Londra Chalet",
+    "city": "londra",
+    "type": "dag-evi",
+    "brand": "nova",
+    "images": [
+      36,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 7.8,
+    "count": 2337,
+    "price": 2059,
+    "stars": 4,
+    "distance": 1.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 54,
+    "name": "Riva Londra Pansiyon",
+    "city": "londra",
+    "type": "pansiyon",
+    "brand": "riva",
+    "images": [
+      35,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.6,
+    "count": 2378,
+    "price": 2812,
+    "stars": 3,
+    "distance": 1.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 55,
+    "name": "Duru Londra Boutique Hotel",
+    "city": "londra",
+    "type": "butik",
+    "brand": "duru",
+    "images": [
+      18,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 8.9,
+    "count": 2419,
+    "price": 3565,
+    "stars": 5,
+    "distance": 2.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 56,
+    "name": "Palm Londra Bungalows",
+    "city": "londra",
+    "type": "bungalov",
+    "brand": "palm",
+    "images": [
+      16,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.2,
+    "count": 2460,
+    "price": 4318,
+    "stars": 4,
+    "distance": 3.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 57,
+    "name": "Mira Londra Hostel",
+    "city": "londra",
+    "type": "hostel",
+    "brand": "mira",
+    "images": [
+      17,
+      19,
+      20,
+      26,
+      22
+    ],
+    "score": 7.5,
+    "count": 2501,
+    "price": 5071,
+    "stars": 3,
+    "distance": 4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 58,
+    "name": "Luma Londra Apart",
+    "city": "londra",
+    "type": "apart",
+    "brand": "luma",
+    "images": [
+      26,
+      34,
+      20,
+      17,
+      22
+    ],
+    "score": 9.3,
+    "count": 2542,
+    "price": 5824,
+    "stars": 5,
+    "distance": 0.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 59,
+    "name": "Arven Londra Suites",
+    "city": "londra",
+    "type": "suit",
+    "brand": "arven",
+    "images": [
+      34,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.6,
+    "count": 2583,
+    "price": 6577,
+    "stars": 4,
+    "distance": 0.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 60,
+    "name": "Pera Londra Guest House",
+    "city": "londra",
+    "type": "konukevi",
+    "brand": "pera",
+    "images": [
+      19,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 7.9,
+    "count": 2624,
+    "price": 1730,
+    "stars": 3,
+    "distance": 1.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 61,
+    "name": "Lotus Dubai Grand Hotel",
+    "city": "dubai",
+    "type": "otel",
+    "brand": "lotus",
+    "images": [
+      15,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.7,
+    "count": 2665,
+    "price": 2483,
+    "stars": 5,
+    "distance": 2.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 62,
+    "name": "Nova Dubai City Apartments",
+    "city": "dubai",
+    "type": "daire",
+    "brand": "nova",
+    "images": [
+      25,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9,
+    "count": 2706,
+    "price": 3236,
+    "stars": 4,
+    "distance": 3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 63,
+    "name": "Riva Dubai Resort & Spa",
+    "city": "dubai",
+    "type": "tatil-koyu",
+    "brand": "riva",
+    "images": [
+      32,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.3,
+    "count": 2747,
+    "price": 3989,
+    "stars": 3,
+    "distance": 3.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 64,
+    "name": "Duru Dubai Garden Villa",
+    "city": "dubai",
+    "type": "villa",
+    "brand": "duru",
+    "images": [
+      24,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 7.6,
+    "count": 2788,
+    "price": 4742,
+    "stars": 5,
+    "distance": 4.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 65,
+    "name": "Palm Dubai Chalet",
+    "city": "dubai",
+    "type": "dag-evi",
+    "brand": "palm",
+    "images": [
+      36,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.4,
+    "count": 2829,
+    "price": 5495,
+    "stars": 4,
+    "distance": 0.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 66,
+    "name": "Mira Dubai Pansiyon",
+    "city": "dubai",
+    "type": "pansiyon",
+    "brand": "mira",
+    "images": [
+      35,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.7,
+    "count": 2870,
+    "price": 6248,
+    "stars": 3,
+    "distance": 1.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 67,
+    "name": "Luma Dubai Boutique Hotel",
+    "city": "dubai",
+    "type": "butik",
+    "brand": "luma",
+    "images": [
+      18,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8,
+    "count": 2911,
+    "price": 1401,
+    "stars": 5,
+    "distance": 2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 68,
+    "name": "Arven Dubai Bungalows",
+    "city": "dubai",
+    "type": "bungalov",
+    "brand": "arven",
+    "images": [
+      16,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 9.8,
+    "count": 2952,
+    "price": 2154,
+    "stars": 4,
+    "distance": 2.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 69,
+    "name": "Pera Dubai Hostel",
+    "city": "dubai",
+    "type": "hostel",
+    "brand": "pera",
+    "images": [
+      17,
+      40,
+      20,
+      26,
+      22
+    ],
+    "score": 9.1,
+    "count": 2993,
+    "price": 2907,
+    "stars": 3,
+    "distance": 3.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 70,
+    "name": "Arden Dubai Apart",
+    "city": "dubai",
+    "type": "apart",
+    "brand": "arden",
+    "images": [
+      26,
+      18,
+      20,
+      17,
+      22
+    ],
+    "score": 8.4,
+    "count": 3034,
+    "price": 3660,
+    "stars": 5,
+    "distance": 4.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 71,
+    "name": "Lotus Dubai Suites",
+    "city": "dubai",
+    "type": "suit",
+    "brand": "lotus",
+    "images": [
+      34,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 7.7,
+    "count": 3075,
+    "price": 4413,
+    "stars": 4,
+    "distance": 0.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 72,
+    "name": "Nova Dubai Guest House",
+    "city": "dubai",
+    "type": "konukevi",
+    "brand": "nova",
+    "images": [
+      19,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 9.5,
+    "count": 3116,
+    "price": 5166,
+    "stars": 3,
+    "distance": 1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 73,
+    "name": "Duru Venedik Grand Hotel",
+    "city": "venedik",
+    "type": "otel",
+    "brand": "duru",
+    "images": [
+      21,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.8,
+    "count": 3157,
+    "price": 5919,
+    "stars": 5,
+    "distance": 1.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 74,
+    "name": "Palm Venedik City Apartments",
+    "city": "venedik",
+    "type": "daire",
+    "brand": "palm",
+    "images": [
+      25,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.1,
+    "count": 3198,
+    "price": 6672,
+    "stars": 4,
+    "distance": 2.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 75,
+    "name": "Mira Venedik Resort & Spa",
+    "city": "venedik",
+    "type": "tatil-koyu",
+    "brand": "mira",
+    "images": [
+      32,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.9,
+    "count": 3239,
+    "price": 1825,
+    "stars": 3,
+    "distance": 3.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 76,
+    "name": "Luma Venedik Garden Villa",
+    "city": "venedik",
+    "type": "villa",
+    "brand": "luma",
+    "images": [
+      24,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.2,
+    "count": 3280,
+    "price": 2578,
+    "stars": 5,
+    "distance": 3.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 77,
+    "name": "Arven Venedik Chalet",
+    "city": "venedik",
+    "type": "dag-evi",
+    "brand": "arven",
+    "images": [
+      36,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8.5,
+    "count": 3321,
+    "price": 3331,
+    "stars": 4,
+    "distance": 4.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 78,
+    "name": "Pera Venedik Pansiyon",
+    "city": "venedik",
+    "type": "pansiyon",
+    "brand": "pera",
+    "images": [
+      35,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 7.8,
+    "count": 3362,
+    "price": 4084,
+    "stars": 3,
+    "distance": 0.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 79,
+    "name": "Arden Venedik Boutique Hotel",
+    "city": "venedik",
+    "type": "butik",
+    "brand": "arden",
+    "images": [
+      18,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.6,
+    "count": 3403,
+    "price": 4837,
+    "stars": 5,
+    "distance": 1.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 80,
+    "name": "Lotus Venedik Bungalows",
+    "city": "venedik",
+    "type": "bungalov",
+    "brand": "lotus",
+    "images": [
+      16,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 8.9,
+    "count": 3444,
+    "price": 5590,
+    "stars": 4,
+    "distance": 2.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 81,
+    "name": "Nova Venedik Hostel",
+    "city": "venedik",
+    "type": "hostel",
+    "brand": "nova",
+    "images": [
+      17,
+      21,
+      20,
+      26,
+      22
+    ],
+    "score": 8.2,
+    "count": 3485,
+    "price": 6343,
+    "stars": 3,
+    "distance": 2.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 82,
+    "name": "Riva Venedik Apart",
+    "city": "venedik",
+    "type": "apart",
+    "brand": "riva",
+    "images": [
+      26,
+      19,
+      20,
+      17,
+      22
+    ],
+    "score": 7.5,
+    "count": 3526,
+    "price": 1496,
+    "stars": 5,
+    "distance": 3.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 83,
+    "name": "Duru Venedik Suites",
+    "city": "venedik",
+    "type": "suit",
+    "brand": "duru",
+    "images": [
+      34,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 9.3,
+    "count": 3567,
+    "price": 2249,
+    "stars": 4,
+    "distance": 4.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 84,
+    "name": "Palm Venedik Guest House",
+    "city": "venedik",
+    "type": "konukevi",
+    "brand": "palm",
+    "images": [
+      19,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.6,
+    "count": 3608,
+    "price": 3002,
+    "stars": 3,
+    "distance": 0.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 85,
+    "name": "Luma Santorini Grand Hotel",
+    "city": "santorini",
+    "type": "otel",
+    "brand": "luma",
+    "images": [
+      29,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 7.9,
+    "count": 3649,
+    "price": 3755,
+    "stars": 5,
+    "distance": 1.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 86,
+    "name": "Arven Santorini City Apartments",
+    "city": "santorini",
+    "type": "daire",
+    "brand": "arven",
+    "images": [
+      25,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.7,
+    "count": 3690,
+    "price": 4508,
+    "stars": 4,
+    "distance": 1.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 87,
+    "name": "Pera Santorini Resort & Spa",
+    "city": "santorini",
+    "type": "tatil-koyu",
+    "brand": "pera",
+    "images": [
+      32,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9,
+    "count": 3731,
+    "price": 5261,
+    "stars": 3,
+    "distance": 2.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 88,
+    "name": "Arden Santorini Garden Villa",
+    "city": "santorini",
+    "type": "villa",
+    "brand": "arden",
+    "images": [
+      24,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.3,
+    "count": 3772,
+    "price": 6014,
+    "stars": 5,
+    "distance": 3.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 89,
+    "name": "Lotus Santorini Chalet",
+    "city": "santorini",
+    "type": "dag-evi",
+    "brand": "lotus",
+    "images": [
+      36,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 7.6,
+    "count": 3813,
+    "price": 6767,
+    "stars": 4,
+    "distance": 3.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 90,
+    "name": "Nova Santorini Pansiyon",
+    "city": "santorini",
+    "type": "pansiyon",
+    "brand": "nova",
+    "images": [
+      35,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.4,
+    "count": 3854,
+    "price": 1920,
+    "stars": 3,
+    "distance": 0.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 91,
+    "name": "Riva Santorini Boutique Hotel",
+    "city": "santorini",
+    "type": "butik",
+    "brand": "riva",
+    "images": [
+      18,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.7,
+    "count": 3895,
+    "price": 2673,
+    "stars": 5,
+    "distance": 0.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 92,
+    "name": "Duru Santorini Bungalows",
+    "city": "santorini",
+    "type": "bungalov",
+    "brand": "duru",
+    "images": [
+      16,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8,
+    "count": 3936,
+    "price": 3426,
+    "stars": 4,
+    "distance": 1.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 93,
+    "name": "Palm Santorini Hostel",
+    "city": "santorini",
+    "type": "hostel",
+    "brand": "palm",
+    "images": [
+      17,
+      34,
+      20,
+      26,
+      22
+    ],
+    "score": 9.8,
+    "count": 3977,
+    "price": 4179,
+    "stars": 3,
+    "distance": 2.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 94,
+    "name": "Mira Santorini Apart",
+    "city": "santorini",
+    "type": "apart",
+    "brand": "mira",
+    "images": [
+      26,
+      40,
+      20,
+      17,
+      22
+    ],
+    "score": 9.1,
+    "count": 4018,
+    "price": 4932,
+    "stars": 5,
+    "distance": 2.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 95,
+    "name": "Luma Santorini Suites",
+    "city": "santorini",
+    "type": "suit",
+    "brand": "luma",
+    "images": [
+      34,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 8.4,
+    "count": 4059,
+    "price": 5685,
+    "stars": 4,
+    "distance": 3.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 96,
+    "name": "Arven Santorini Guest House",
+    "city": "santorini",
+    "type": "konukevi",
+    "brand": "arven",
+    "images": [
+      19,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 7.7,
+    "count": 4100,
+    "price": 6438,
+    "stars": 3,
+    "distance": 4.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 97,
+    "name": "Arden Agra Grand Hotel",
+    "city": "agra",
+    "type": "otel",
+    "brand": "arden",
+    "images": [
+      31,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9.5,
+    "count": 4141,
+    "price": 1591,
+    "stars": 5,
+    "distance": 0.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 98,
+    "name": "Lotus Agra City Apartments",
+    "city": "agra",
+    "type": "daire",
+    "brand": "lotus",
+    "images": [
+      25,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.8,
+    "count": 4182,
+    "price": 2344,
+    "stars": 4,
+    "distance": 1.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 99,
+    "name": "Nova Agra Resort & Spa",
+    "city": "agra",
+    "type": "tatil-koyu",
+    "brand": "nova",
+    "images": [
+      32,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.1,
+    "count": 4223,
+    "price": 3097,
+    "stars": 3,
+    "distance": 1.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 100,
+    "name": "Riva Agra Garden Villa",
+    "city": "agra",
+    "type": "villa",
+    "brand": "riva",
+    "images": [
+      24,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.9,
+    "count": 4264,
+    "price": 3850,
+    "stars": 5,
+    "distance": 2.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 101,
+    "name": "Duru Agra Chalet",
+    "city": "agra",
+    "type": "dag-evi",
+    "brand": "duru",
+    "images": [
+      36,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.2,
+    "count": 4305,
+    "price": 4603,
+    "stars": 4,
+    "distance": 3.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 102,
+    "name": "Palm Agra Pansiyon",
+    "city": "agra",
+    "type": "pansiyon",
+    "brand": "palm",
+    "images": [
+      35,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8.5,
+    "count": 4346,
+    "price": 5356,
+    "stars": 3,
+    "distance": 4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 103,
+    "name": "Mira Agra Boutique Hotel",
+    "city": "agra",
+    "type": "butik",
+    "brand": "mira",
+    "images": [
+      18,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 7.8,
+    "count": 4387,
+    "price": 6109,
+    "stars": 5,
+    "distance": 0.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 104,
+    "name": "Luma Agra Bungalows",
+    "city": "agra",
+    "type": "bungalov",
+    "brand": "luma",
+    "images": [
+      16,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.6,
+    "count": 4428,
+    "price": 6862,
+    "stars": 4,
+    "distance": 0.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 105,
+    "name": "Arven Agra Hostel",
+    "city": "agra",
+    "type": "hostel",
+    "brand": "arven",
+    "images": [
+      17,
+      18,
+      20,
+      26,
+      22
+    ],
+    "score": 8.9,
+    "count": 4469,
+    "price": 2015,
+    "stars": 3,
+    "distance": 1.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 106,
+    "name": "Pera Agra Apart",
+    "city": "agra",
+    "type": "apart",
+    "brand": "pera",
+    "images": [
+      26,
+      21,
+      20,
+      17,
+      22
+    ],
+    "score": 8.2,
+    "count": 4510,
+    "price": 2768,
+    "stars": 5,
+    "distance": 2.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 107,
+    "name": "Arden Agra Suites",
+    "city": "agra",
+    "type": "suit",
+    "brand": "arden",
+    "images": [
+      34,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 7.5,
+    "count": 4551,
+    "price": 3521,
+    "stars": 4,
+    "distance": 3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 108,
+    "name": "Lotus Agra Guest House",
+    "city": "agra",
+    "type": "konukevi",
+    "brand": "lotus",
+    "images": [
+      19,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 9.3,
+    "count": 4592,
+    "price": 4274,
+    "stars": 3,
+    "distance": 3.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 109,
+    "name": "Riva Antalya Grand Hotel",
+    "city": "antalya",
+    "type": "otel",
+    "brand": "riva",
+    "images": [
+      15,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.6,
+    "count": 4633,
+    "price": 5027,
+    "stars": 5,
+    "distance": 4.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 110,
+    "name": "Duru Antalya City Apartments",
+    "city": "antalya",
+    "type": "daire",
+    "brand": "duru",
+    "images": [
+      25,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 7.9,
+    "count": 4674,
+    "price": 5780,
+    "stars": 4,
+    "distance": 0.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 111,
+    "name": "Palm Antalya Resort & Spa",
+    "city": "antalya",
+    "type": "tatil-koyu",
+    "brand": "palm",
+    "images": [
+      32,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.7,
+    "count": 4715,
+    "price": 6533,
+    "stars": 3,
+    "distance": 1.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 112,
+    "name": "Mira Antalya Garden Villa",
+    "city": "antalya",
+    "type": "villa",
+    "brand": "mira",
+    "images": [
+      24,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9,
+    "count": 4756,
+    "price": 1686,
+    "stars": 5,
+    "distance": 2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 113,
+    "name": "Luma Antalya Chalet",
+    "city": "antalya",
+    "type": "dag-evi",
+    "brand": "luma",
+    "images": [
+      36,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.3,
+    "count": 4797,
+    "price": 2439,
+    "stars": 4,
+    "distance": 2.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 114,
+    "name": "Arven Antalya Pansiyon",
+    "city": "antalya",
+    "type": "pansiyon",
+    "brand": "arven",
+    "images": [
+      35,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 7.6,
+    "count": 4838,
+    "price": 3192,
+    "stars": 3,
+    "distance": 3.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 115,
+    "name": "Pera Antalya Boutique Hotel",
+    "city": "antalya",
+    "type": "butik",
+    "brand": "pera",
+    "images": [
+      18,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 9.4,
+    "count": 4879,
+    "price": 3945,
+    "stars": 5,
+    "distance": 4.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 116,
+    "name": "Arden Antalya Bungalows",
+    "city": "antalya",
+    "type": "bungalov",
+    "brand": "arden",
+    "images": [
+      16,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.7,
+    "count": 4920,
+    "price": 4698,
+    "stars": 4,
+    "distance": 0.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 117,
+    "name": "Lotus Antalya Hostel",
+    "city": "antalya",
+    "type": "hostel",
+    "brand": "lotus",
+    "images": [
+      17,
+      19,
+      20,
+      26,
+      22
+    ],
+    "score": 8,
+    "count": 4961,
+    "price": 5451,
+    "stars": 3,
+    "distance": 1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 118,
+    "name": "Nova Antalya Apart",
+    "city": "antalya",
+    "type": "apart",
+    "brand": "nova",
+    "images": [
+      26,
+      34,
+      20,
+      17,
+      22
+    ],
+    "score": 9.8,
+    "count": 5002,
+    "price": 6204,
+    "stars": 5,
+    "distance": 1.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 119,
+    "name": "Riva Antalya Suites",
+    "city": "antalya",
+    "type": "suit",
+    "brand": "riva",
+    "images": [
+      34,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.1,
+    "count": 5043,
+    "price": 1357,
+    "stars": 4,
+    "distance": 2.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 120,
+    "name": "Duru Antalya Guest House",
+    "city": "antalya",
+    "type": "konukevi",
+    "brand": "duru",
+    "images": [
+      19,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 8.4,
+    "count": 5084,
+    "price": 2110,
+    "stars": 3,
+    "distance": 3.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 121,
+    "name": "Mira Bodrum Grand Hotel",
+    "city": "bodrum",
+    "type": "otel",
+    "brand": "mira",
+    "images": [
+      21,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 7.7,
+    "count": 5125,
+    "price": 2863,
+    "stars": 5,
+    "distance": 3.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 122,
+    "name": "Luma Bodrum City Apartments",
+    "city": "bodrum",
+    "type": "daire",
+    "brand": "luma",
+    "images": [
+      25,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9.5,
+    "count": 5166,
+    "price": 3616,
+    "stars": 4,
+    "distance": 4.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 123,
+    "name": "Arven Bodrum Resort & Spa",
+    "city": "bodrum",
+    "type": "tatil-koyu",
+    "brand": "arven",
+    "images": [
+      32,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.8,
+    "count": 5207,
+    "price": 4369,
+    "stars": 3,
+    "distance": 0.7,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 124,
+    "name": "Pera Bodrum Garden Villa",
+    "city": "bodrum",
+    "type": "villa",
+    "brand": "pera",
+    "images": [
+      24,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.1,
+    "count": 5248,
+    "price": 5122,
+    "stars": 5,
+    "distance": 1.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 125,
+    "name": "Arden Bodrum Chalet",
+    "city": "bodrum",
+    "type": "dag-evi",
+    "brand": "arden",
+    "images": [
+      36,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.9,
+    "count": 5289,
+    "price": 5875,
+    "stars": 4,
+    "distance": 2.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 126,
+    "name": "Lotus Bodrum Pansiyon",
+    "city": "bodrum",
+    "type": "pansiyon",
+    "brand": "lotus",
+    "images": [
+      35,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.2,
+    "count": 5330,
+    "price": 6628,
+    "stars": 3,
+    "distance": 2.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 127,
+    "name": "Nova Bodrum Boutique Hotel",
+    "city": "bodrum",
+    "type": "butik",
+    "brand": "nova",
+    "images": [
+      18,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 8.5,
+    "count": 5371,
+    "price": 1781,
+    "stars": 5,
+    "distance": 3.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 128,
+    "name": "Riva Bodrum Bungalows",
+    "city": "bodrum",
+    "type": "bungalov",
+    "brand": "riva",
+    "images": [
+      16,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 7.8,
+    "count": 5412,
+    "price": 2534,
+    "stars": 4,
+    "distance": 4.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 129,
+    "name": "Duru Bodrum Hostel",
+    "city": "bodrum",
+    "type": "hostel",
+    "brand": "duru",
+    "images": [
+      17,
+      40,
+      20,
+      26,
+      22
+    ],
+    "score": 9.6,
+    "count": 5453,
+    "price": 3287,
+    "stars": 3,
+    "distance": 0.4,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 130,
+    "name": "Palm Bodrum Apart",
+    "city": "bodrum",
+    "type": "apart",
+    "brand": "palm",
+    "images": [
+      26,
+      18,
+      20,
+      17,
+      22
+    ],
+    "score": 8.9,
+    "count": 5494,
+    "price": 4040,
+    "stars": 5,
+    "distance": 1.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 131,
+    "name": "Mira Bodrum Suites",
+    "city": "bodrum",
+    "type": "suit",
+    "brand": "mira",
+    "images": [
+      34,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 8.2,
+    "count": 5535,
+    "price": 4793,
+    "stars": 4,
+    "distance": 1.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 132,
+    "name": "Luma Bodrum Guest House",
+    "city": "bodrum",
+    "type": "konukevi",
+    "brand": "luma",
+    "images": [
+      19,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 7.5,
+    "count": 5576,
+    "price": 5546,
+    "stars": 3,
+    "distance": 2.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 133,
+    "name": "Pera Fethiye Grand Hotel",
+    "city": "fethiye",
+    "type": "otel",
+    "brand": "pera",
+    "images": [
+      29,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 9.3,
+    "count": 5617,
+    "price": 6299,
+    "stars": 5,
+    "distance": 3.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 134,
+    "name": "Arden Fethiye City Apartments",
+    "city": "fethiye",
+    "type": "daire",
+    "brand": "arden",
+    "images": [
+      25,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 8.6,
+    "count": 5658,
+    "price": 1452,
+    "stars": 4,
+    "distance": 3.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 135,
+    "name": "Lotus Fethiye Resort & Spa",
+    "city": "fethiye",
+    "type": "tatil-koyu",
+    "brand": "lotus",
+    "images": [
+      32,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 7.9,
+    "count": 5699,
+    "price": 2205,
+    "stars": 3,
+    "distance": 0.1,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 136,
+    "name": "Nova Fethiye Garden Villa",
+    "city": "fethiye",
+    "type": "villa",
+    "brand": "nova",
+    "images": [
+      24,
+      21,
+      20,
+      26,
+      17
+    ],
+    "score": 9.7,
+    "count": 5740,
+    "price": 2958,
+    "stars": 5,
+    "distance": 0.8,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 137,
+    "name": "Riva Fethiye Chalet",
+    "city": "fethiye",
+    "type": "dag-evi",
+    "brand": "riva",
+    "images": [
+      36,
+      19,
+      20,
+      26,
+      17
+    ],
+    "score": 9,
+    "count": 5781,
+    "price": 3711,
+    "stars": 4,
+    "distance": 1.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 138,
+    "name": "Duru Fethiye Pansiyon",
+    "city": "fethiye",
+    "type": "pansiyon",
+    "brand": "duru",
+    "images": [
+      35,
+      34,
+      20,
+      26,
+      17
+    ],
+    "score": 8.3,
+    "count": 5822,
+    "price": 4464,
+    "stars": 3,
+    "distance": 2.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 139,
+    "name": "Palm Fethiye Boutique Hotel",
+    "city": "fethiye",
+    "type": "butik",
+    "brand": "palm",
+    "images": [
+      18,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 7.6,
+    "count": 5863,
+    "price": 5217,
+    "stars": 5,
+    "distance": 2.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Havaalanı servisi"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 140,
+    "name": "Mira Fethiye Bungalows",
+    "city": "fethiye",
+    "type": "bungalov",
+    "brand": "mira",
+    "images": [
+      16,
+      18,
+      20,
+      26,
+      17
+    ],
+    "score": 9.4,
+    "count": 5904,
+    "price": 5970,
+    "stars": 4,
+    "distance": 3.6,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 141,
+    "name": "Luma Fethiye Hostel",
+    "city": "fethiye",
+    "type": "hostel",
+    "brand": "luma",
+    "images": [
+      17,
+      21,
+      20,
+      26,
+      22
+    ],
+    "score": 8.7,
+    "count": 5945,
+    "price": 6723,
+    "stars": 3,
+    "distance": 4.3,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Otopark",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "erken",
+    "discount": 20
+  },
+  {
+    "id": 142,
+    "name": "Arven Fethiye Apart",
+    "city": "fethiye",
+    "type": "apart",
+    "brand": "arven",
+    "images": [
+      26,
+      19,
+      20,
+      17,
+      22
+    ],
+    "score": 8,
+    "count": 5986,
+    "price": 1876,
+    "stars": 5,
+    "distance": 0.5,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Evcil hayvan kabul edilir",
+      "Spa"
+    ],
+    "deal": "",
+    "discount": 0
+  },
+  {
+    "id": 143,
+    "name": "Pera Fethiye Suites",
+    "city": "fethiye",
+    "type": "suit",
+    "brand": "pera",
+    "images": [
+      34,
+      20,
+      26,
+      17,
+      22
+    ],
+    "score": 9.8,
+    "count": 6027,
+    "price": 2629,
+    "stars": 4,
+    "distance": 1.2,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi",
+      "Spa"
+    ],
+    "deal": "kisa-tatil",
+    "discount": 15
+  },
+  {
+    "id": 144,
+    "name": "Arden Fethiye Guest House",
+    "city": "fethiye",
+    "type": "konukevi",
+    "brand": "arden",
+    "images": [
+      19,
+      40,
+      20,
+      26,
+      17
+    ],
+    "score": 9.1,
+    "count": 6068,
+    "price": 3382,
+    "stars": 3,
+    "distance": 1.9,
+    "amenities": [
+      "Ücretsiz WiFi",
+      "Kahvaltı dahil",
+      "Ücretsiz iptal",
+      "Yüzme havuzu",
+      "Havaalanı servisi"
+    ],
+    "deal": "erken",
+    "discount": 20
+  }
+]

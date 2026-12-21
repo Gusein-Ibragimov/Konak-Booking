@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "otel",
+    "name": "Oteller",
+    "image": 20
+  },
+  {
+    "slug": "daire",
+    "name": "Daireler",
+    "image": 25
+  },
+  {
+    "slug": "tatil-koyu",
+    "name": "Tatil köyleri",
+    "image": 32
+  },
+  {
+    "slug": "villa",
+    "name": "Villalar",
+    "image": 24
+  },
+  {
+    "slug": "dag-evi",
+    "name": "Dağ evleri",
+    "image": 36
+  },
+  {
+    "slug": "pansiyon",
+    "name": "Pansiyonlar",
+    "image": 35
+  },
+  {
+    "slug": "butik",
+    "name": "Butik oteller",
+    "image": 18
+  },
+  {
+    "slug": "bungalov",
+    "name": "Bungalovlar",
+    "image": 16
+  },
+  {
+    "slug": "hostel",
+    "name": "Hosteller",
+    "image": 17
+  },
+  {
+    "slug": "apart",
+    "name": "Apart oteller",
+    "image": 26
+  },
+  {
+    "slug": "suit",
+    "name": "Süitler",
+    "image": 34
+  },
+  {
+    "slug": "konukevi",
+    "name": "Konukevleri",
+    "image": 19
+  }
+]

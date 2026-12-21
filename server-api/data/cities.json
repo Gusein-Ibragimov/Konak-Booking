@@ -1,0 +1,98 @@
+[
+  {
+    "slug": "istanbul",
+    "name": "İstanbul",
+    "image": 0,
+    "country": "Türkiye",
+    "flag": "🇹🇷",
+    "area": "Beyoğlu"
+  },
+  {
+    "slug": "kapadokya",
+    "name": "Kapadokya",
+    "image": 4,
+    "country": "Türkiye",
+    "flag": "🇹🇷",
+    "area": "Göreme"
+  },
+  {
+    "slug": "paris",
+    "name": "Paris",
+    "image": 14,
+    "country": "Fransa",
+    "flag": "🇫🇷",
+    "area": "Montmartre"
+  },
+  {
+    "slug": "roma",
+    "name": "Roma",
+    "image": 12,
+    "country": "İtalya",
+    "flag": "🇮🇹",
+    "area": "Prati"
+  },
+  {
+    "slug": "londra",
+    "name": "Londra",
+    "image": 13,
+    "country": "Birleşik Krallık",
+    "flag": "🇬🇧",
+    "area": "Soho"
+  },
+  {
+    "slug": "dubai",
+    "name": "Dubai",
+    "image": 10,
+    "country": "BAE",
+    "flag": "🇦🇪",
+    "area": "Marina"
+  },
+  {
+    "slug": "venedik",
+    "name": "Venedik",
+    "image": 9,
+    "country": "İtalya",
+    "flag": "🇮🇹",
+    "area": "San Marco"
+  },
+  {
+    "slug": "santorini",
+    "name": "Santorini",
+    "image": 8,
+    "country": "Yunanistan",
+    "flag": "🇬🇷",
+    "area": "Oia"
+  },
+  {
+    "slug": "agra",
+    "name": "Agra",
+    "image": 5,
+    "country": "Hindistan",
+    "flag": "🇮🇳",
+    "area": "Tajganj"
+  },
+  {
+    "slug": "antalya",
+    "name": "Antalya",
+    "image": 32,
+    "country": "Türkiye",
+    "flag": "🇹🇷",
+    "area": "Lara"
+  },
+  {
+    "slug": "bodrum",
+    "name": "Bodrum",
+    "image": 29,
+    "country": "Türkiye",
+    "flag": "🇹🇷",
+    "area": "Gümbet"
+  },
+  {
+    "slug": "fethiye",
+    "name": "Fethiye",
+    "image": 41,
+    "country": "Türkiye",
+    "flag": "🇹🇷",
+    "area": "Çalış"
+  }
+]
