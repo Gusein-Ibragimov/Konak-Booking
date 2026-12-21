@@ -2,7 +2,7 @@ import type {Product,Result,Query} from '~/types'
 export async function useListing(group:'type'|'brand'|'city'|'deal'|'search'){
  const route=useRoute(),{get,load,store}=useCatalog()
  const slug=String(route.params.slug||'')
- const heading=ref('Tüm tesisler')
+ 
  const scope:Query=group==='search'?{}:{[group]:slug}
  const filters=reactive({sort:'',max:7500,score:0,stars:0,amenities:[] as string[],page:1})
  const query=computed(()=>({...scope,...filters,amenities:filters.amenities.join('|'),q:group==='search'?String(route.query.q||''):''}))
@@ -20,5 +20,5 @@ export async function useListing(group:'type'|'brand'|'city'|'deal'|'search'){
  },{watch:[request]})
  if(state.data.value?.title==='')throw createError({statusCode:404,fatal:true})
  function clear(){Object.assign(filters,{max:7500,score:0,stars:0,amenities:[],sort:'',page:1})}
- return {...state,filters,clear,heading}
+ return {...state,filters,clear}
 }

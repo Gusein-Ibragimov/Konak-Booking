@@ -1,17 +1,45 @@
 {
-  "name":"konak-web-programlama","private":true,"type":"module","engines":{"node":">=22.14.0"},
-  "scripts":{
-    "api":"node --import tsx server-api/index.ts",
-    "dev":"concurrently -k \"npm:api\" \"nuxt dev\"",
-    "build":"node scripts/render.mjs build","generate":"node scripts/render.mjs generate",
-    "start":"concurrently -k \"npm:api\" \"node .output/server/index.mjs\"",
-    "typecheck":"nuxt typecheck && tsc -p server-api/tsconfig.json",
-    "test":"vitest run","postinstall":"nuxt prepare"
+  "name": "konak-web-programlama",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.14.0"
   },
-  "dependencies":{
-    "nuxt":"3.21.11","vue":"^3.5.28","vue-router":"^4.6.4","pinia":"^3.0.4","@pinia/nuxt":"^0.11.3",
-    "firebase":"^12.7.0","express":"^5.2.1","cors":"^2.8.5","lucide-vue-next":"^0.562.0",
-    "@fontsource-variable/inter":"^5.2.5","concurrently":"^9.2.1","tsx":"^4.21.0"
+  "scripts": {
+    "api": "node --import tsx server-api/index.ts",
+    "dev": "concurrently -k \"npm:api\" \"nuxt dev\"",
+    "build": "node scripts/render.mjs build",
+    "generate": "node scripts/render.mjs generate",
+    "start": "concurrently -k \"npm:api\" \"node .output/server/index.mjs\"",
+    "typecheck": "nuxt typecheck && tsc -p server-api/tsconfig.json",
+    "test": "vitest run",
+    "postinstall": "nuxt prepare",
+    "emulators": "npx --yes firebase-tools@13.35.1 emulators:start --only auth,firestore --project demo-konak",
+    "dev:firebase": "node scripts/emulator.mjs"
   },
-  "devDependencies":{"typescript":"~5.9.3","vue-tsc":"^3.2.2","@types/node":"^24.10.0","@types/express":"^5.0.6","@types/cors":"^2.8.19","vitest":"^4.0.16","supertest":"^7.2.2","@types/supertest":"^6.0.3","prettier":"^3.7.4"}
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.2.5",
+    "@pinia/nuxt": "^0.11.3",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "firebase": "^12.7.0",
+    "lucide-vue-next": "^0.562.0",
+    "nuxt": "3.21.11",
+    "pinia": "^3.0.4",
+    "tsx": "^4.21.0",
+    "vue": "^3.5.28",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.10.0",
+    "@types/supertest": "^6.0.3",
+    "prettier": "^3.7.4",
+    "supertest": "^7.2.2",
+    "typescript": "~5.9.3",
+    "vitest": "^4.0.16",
+    "vue-tsc": "^3.2.2"
+  }
 }

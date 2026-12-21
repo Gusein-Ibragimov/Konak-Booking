@@ -1,3 +1,4 @@
+process.env.NITRO_NO_UNIX_SOCKET="1"
 const staticPages=['hakkimizda','yardim','iletisim','gizlilik','iptal','kosullar']
 const privatePages=['sepet','odeme/**','hesap','hesap/**','giris','kayit','sifre','onay/**']
 const serverPages=['','ara','otel/**','sehir/**','tur/**','marka/**','firsatlar','firsatlar/**','seyahat/**','tesis-ekle']

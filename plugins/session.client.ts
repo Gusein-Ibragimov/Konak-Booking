@@ -31,7 +31,7 @@ export default defineNuxtPlugin(async()=>{
  }
  if(!v){
  const hotel=email===testEmail&&(demo||emulator)?await $fetch<Product>(config.catalogUrl+'/products/1'):undefined
- v=sample(name||email.split('@')[0]!,email,hotel)
+ v=sample(name||(hotel?'Deniz Yılmaz':email.split('@')[0]!),email,hotel)
  await save(id,v)
  }
  if(create||!user.uid){

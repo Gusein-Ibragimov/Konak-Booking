@@ -1,7 +1,7 @@
 <script setup lang="ts">
 definePageMeta({layout:'account',middleware:'auth'})
 useMeta('Kaydedilenler')
-const user=useAuthStore()
+
 const favorites=useFavoritesStore()
 </script>
 <template>
