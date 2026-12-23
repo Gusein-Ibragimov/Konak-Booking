@@ -74,8 +74,23 @@ export default defineNuxtPlugin(async () => {
     localStorage.removeItem(local('guest'))
     await save(id, v)
   }
+  let ready = false
+  let startupFailure: unknown
+  function problem(code: string) {
+    return Object.assign(new Error(code), { code })
+  }
+  function checkSession() {
+    if (!demo && !ready) throw startupFailure || problem('konak/init')
+  }
   async function setup() {
     if (!demo) {
+      if (!emulator) {
+        if (mode !== 'firebase') throw problem('konak/mode')
+        if (!config.firebaseApiKey?.trim()) throw problem('konak/missing-api-key')
+        if (!config.firebaseProjectId?.trim()) throw problem('konak/missing-project-id')
+        if (!config.firebaseAppId?.trim()) throw problem('konak/missing-app-id')
+        if (!config.firebaseAuthDomain?.trim()) throw problem('konak/missing-auth-domain')
+      }
       const { initializeApp, getApps } = await import('firebase/app')
       fb = await import('firebase/auth')
       fs = await import('firebase/firestore')
@@ -98,6 +113,7 @@ export default defineNuxtPlugin(async () => {
         fs.connectFirestoreEmulator(db, '127.0.0.1', 8080)
       }
       await auth.authStateReady()
+      ready = true
       if (auth.currentUser) return restore(auth.currentUser.uid, auth.currentUser.email || '')
     } else {
       const id = localStorage.getItem(local('active'))
@@ -112,7 +128,12 @@ export default defineNuxtPlugin(async () => {
   }
   try {
     await setup()
-  } catch {
+  } catch (cause) {
+    // İlk başlatma hatasını sakla. Profil yükleme hatası yeni girişe engel olmamalı.
+    if (!ready && !demo) {
+      startupFailure =
+        cause && typeof cause === 'object' && 'code' in cause ? cause : problem('konak/init')
+    }
     ui.toast('Oturum yüklenemedi. Bağlantıyı kontrol edin.')
   }
   function flush() {
@@ -136,6 +157,7 @@ export default defineNuxtPlugin(async () => {
     { deep: true, flush: 'post' }
   )
   async function login(email: string, password: string, name = '') {
+    checkSession()
     email = email.trim().toLowerCase()
     if (demo) {
       const key = local('pass:' + email)
@@ -160,7 +182,20 @@ export default defineNuxtPlugin(async () => {
           return fb.createUserWithEmailAndPassword(auth, email, password)
         throw err
       })
-      await restore(result.user.uid, email, name, true)
+      try {
+        await restore(result.user.uid, email, name, true)
+      } catch (cause) {
+        if (
+          cause &&
+          typeof cause === 'object' &&
+          'code' in cause &&
+          ['permission-denied', 'unavailable', 'not-found', 'failed-precondition'].includes(
+            String(cause.code)
+          )
+        )
+          throw cause
+        throw problem('konak/profile')
+      }
     }
   }
   async function logout() {
@@ -172,6 +207,7 @@ export default defineNuxtPlugin(async () => {
     await navigateTo('/')
   }
   async function reset(email: string) {
+    checkSession()
     if (!demo) await fb.sendPasswordResetEmail(auth, email)
   }
   return { provide: { session: { login, logout, reset, flush } } }
