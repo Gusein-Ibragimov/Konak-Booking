@@ -25,13 +25,32 @@ Ana sayfada İstanbul'u ve iki farklı tarih seçin. Ara → Yer durumuna bak �
 | emulator | Kimlik ve veri işlemleri Firebase istemci SDK'sıyla yerel Authentication ve Firestore emülatörlerine gider. Proje kimliği demo-konak. |
 | firebase | Kişisel Firebase projesine bağlanır. Web yapılandırması ve önceden kurulmuş kurallar gerekir. |
 
-### Firebase'i anahtar gerektirmeden göstermek
+### Firebase emülatörlerini çalıştırmak
 
 Önce demo sunucusunu kapatın. Java 21 ve Node.js kurulu olmalı. Proje dizininde bir terminalde `npm run emulators` çalıştırın. Firebase CLI ilk seferde gerekli dosyaları indirir. Emülatörler hazır olduğunda ikinci terminalde `npm run dev:firebase` çalıştırın. Bu komut örnek kullanıcıyı yalnızca yerel emülatörde açar ve uygulamayı derleyip başlatır. Ardından yukarıdaki akışı tekrarlayın.
 
 - Authentication 9099 ve Firestore 8080 portundadır. Emülatör kapatılınca geçici veriler silinir.
 - Emülatör çalışırken `npm run test:rules` iki geçici kullanıcıyla altı koleksiyonda sahip, başka hesap ve anonim erişim denetimlerini çalıştırır.
-- Bulut sürümü için .env.example dosyasını .env olarak kopyalayın. NUXT_PUBLIC_AUTH_MODE değerini firebase yapın ve Firebase web uygulamanızın dört alanını yerel dosyada doldurun. Email/Password ve Firestore'u etkinleştirin. firestore.rules içeriğini kendi projenizin Firestore kurallarına uygulayın. Uygulamayı yeniden derleyin ve Kaydol ekranından yeni test hesabı açın. Yönetici anahtarı kullanmayın. Bulut hesabı bu teslimde kurulmadı.
+### Firebase ile kayıt ve oturum açma
+
+Kayıt, giriş ve sepet verilerinin saklanması gerçek bir Firebase projesinde kontrol edildi. Teslim edilen kaynak kod kişisel Firebase ayarlarını içermez. `.env` olmadan uygulama yerel demo modunda başlar.
+
+1. Firebase konsolunda kendi web uygulamanızı seçin. Authentication bölümünde Email/Password yöntemini etkinleştirin ve varsayılan Firestore veritabanını oluşturun.
+2. Bu proje için ayrılmış veritabanında `firestore.rules` dosyasındaki erişim kurallarını yayımlayın.
+3. Proje kökünde `.env.example` dosyasının bir kopyasını `.env` adıyla kaydedin. Mevcut bir `.env` dosyanız varsa önce içeriğini kontrol edin.
+4. `NUXT_PUBLIC_AUTH_MODE=firebase` ayarını yapın. Web uygulamasındaki Config değerlerini aşağıdaki tabloya göre aktarın.
+
+| Firebase Web Config | .env değişkeni |
+| --- | --- |
+| apiKey | NUXT_PUBLIC_FIREBASE_API_KEY |
+| projectId | NUXT_PUBLIC_FIREBASE_PROJECT_ID |
+| authDomain | NUXT_PUBLIC_FIREBASE_AUTH_DOMAIN |
+| appId | NUXT_PUBLIC_FIREBASE_APP_ID |
+
+5. Sunucuyu durdurup `npm run demo` komutunu çalıştırın. Bu komut uygulamayı derler ve başlatır. Oturum modunu `NUXT_PUBLIC_AUTH_MODE` belirler.
+6. **Kaydol** ile bir test hesabı açın. Bir tesisi sepete ekleyin. Çıkış yapıp aynı hesapla yeniden giriş yapın. Authentication listesindeki kullanıcıyı ve Firestore'daki `carts` belgesini kontrol edin.
+
+Kayıt sırasında profil verilerine erişim reddedilirse önce Authentication listesini kontrol edin. Hesap oluşturulduysa kuralları düzelttikten sonra aynı hesapla giriş yapın. Yönetici anahtarını istemciye koymayın. `.env` dosyasını Git deposuna veya teslim arşivine eklemeyin.
 
 ## Projeyi geliştirmek
 
